@@ -218,6 +218,5 @@ expanding.
 **Empty Known Issues is a warning sign.** Real datasets have quirks. Worth a
 `minor` finding asking what they are.
 
-**The RFP timeline is internally inconsistent** and not yet settled. If a date
-bears on your evaluation, say the published timeline is contradictory and needs
-confirming from the authors. Do not pick one.
+**Take dates from the CFP.** If a date bears on your evaluation, use the timeline
+in `cfp-summary.md`, which follows the published CFP.

@@ -73,7 +73,10 @@ simulation, segmentation, digital twin construction, and so on.
 
 ## Dataset Characterization
 
-- **Data Collection Method:** clinical / phantom / synthetic / animal
+- **Data Collection Method:** clinical / phantom / synthetic / animal. For simulated
+  data, name the simulator and version; the
+  [simulation metadata guide](https://github.com/open-h/open-h-4dphysio/blob/main/docs/simulation-metadata.md) lists what else is
+  recommended
 - **Labeling Method:** N/A, human-annotated, semi-automatic, derived
 - **Acquisition system:** scanner make and model, and the imaging protocol
 - **Gating:** retrospective ECG, prospective ECG, respiratory belt, navigator,
